@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],base:"/the-kilifi-rental-management-system",
+  plugins: [react()],base:"/The-Kilifi-Rentals-management-system",
 
 })
